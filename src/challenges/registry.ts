@@ -21,4 +21,11 @@ export interface ChallengeEntry {
  *     },
  *   ];
  */
-export const challenges: readonly ChallengeEntry[] = [];
+export const challenges: readonly ChallengeEntry[] = [
+    {
+      slug: "challenge-1",
+      title: "01. Inventory & Cart Total Calculator",
+      summary: "Build a type-safe Inventory & Cart Total Calculator using interfaces and union types.",
+      component: (await import("./challenge1")).default,
+    }
+];
