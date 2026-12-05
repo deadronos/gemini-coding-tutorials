@@ -38,10 +38,24 @@ interface Product {
     discountPercent?: number
 }
 
+function safeDiscount(discountPercent?: number): number {
+    let discountSafe=0;
+    if (discountPercent !== undefined && !isNaN(discountPercent)) {
+        if (discountPercent>100)
+            discountSafe = 1;
+        else if (discountPercent < 0)
+            discountSafe = 0;
+        else
+            discountSafe = discountPercent / 100;
+            
+    }
+    return discountSafe;
+}
+
 function calculateTotal(items: Product[]): number {
     let total:number =0;
     for (const item of items) {
-        let discount:number=(item.discountPercent ?? 0) / 100;
+        let discount:number = safeDiscount(item.discountPercent);
         total += item.price * (1 - discount);
     }
     return total;
