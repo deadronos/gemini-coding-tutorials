@@ -39,5 +39,11 @@ export const challenges: readonly ChallengeEntry[] = [
       title: "03. Generic Collection Query & Indexing Helper",
       summary: "Build a type-safe Generic Collection Query & Indexing Helper using generic type parameters, extends constraints, and indexed access types.",
       component: (await import("./challenge3")).default,
+    },
+    {
+      slug: "challenge-4",
+      title: "04. User Profile Validator & Patch",
+      summary: "Build a type-safe User Profile Validator & Patch using type predicates, unknown narrowing, and utility types.",
+      component: (await import("./challenge4")).default,
     }
 ];
