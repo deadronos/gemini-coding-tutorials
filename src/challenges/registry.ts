@@ -33,5 +33,11 @@ export const challenges: readonly ChallengeEntry[] = [
       title: "02. Notification & Event Dispatcher",
       summary: "Build a type-safe Notification & Event Dispatcher using discriminated unions and exhaustive type checking.",
       component: (await import("./challenge2")).default,
+    },
+    {
+      slug: "challenge-3",
+      title: "03. Generic Collection Query & Indexing Helper",
+      summary: "Build a type-safe Generic Collection Query & Indexing Helper using generic type parameters, extends constraints, and indexed access types.",
+      component: (await import("./challenge3")).default,
     }
 ];
