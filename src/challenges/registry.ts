@@ -27,5 +27,11 @@ export const challenges: readonly ChallengeEntry[] = [
       title: "01. Inventory & Cart Total Calculator",
       summary: "Build a type-safe Inventory & Cart Total Calculator using interfaces and union types.",
       component: (await import("./challenge1")).default,
+    },
+    {
+      slug: "challenge-2",
+      title: "02. Notification & Event Dispatcher",
+      summary: "Build a type-safe Notification & Event Dispatcher using discriminated unions and exhaustive type checking.",
+      component: (await import("./challenge2")).default,
     }
 ];
